@@ -1,0 +1,13 @@
+{
+  "name": "literary-terms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "scrape:test": "LIMIT=3 node scrape.js",
+    "build": "node build-pages.js"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
