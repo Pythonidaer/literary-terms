@@ -78,7 +78,6 @@
 
   function drag(y) {
     dragLetter = letterAt(y);
-    if (onGlossary) jump(dragLetter);
   }
 
   toggle.addEventListener("click", () => {
@@ -97,13 +96,13 @@
     if (dragging || event.pointerType === "mouse") magnify(event.clientY);
   });
 
-  const endDrag = () => {
+  const endDrag = (event) => {
     if (!dragging) {
       magnify();
       return;
     }
     dragging = false;
-    if (!onGlossary && dragLetter) jump(dragLetter);
+    if (event.type === "pointerup" && dragLetter) jump(dragLetter);
     dragLetter = null;
     magnify();
   };
