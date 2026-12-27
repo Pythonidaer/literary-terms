@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Synesis</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Synesis</h1>
-    
-	
-		    <p>Have you ever encountered a <a href="https://literarydevices.net/sentence/">sentence</a> that seems to bend the rules of grammar, yet still feels… right? Perhaps a construction that appears illogical, but beautifully conveys a specific meaning? You might be witnessing the subtle <a href="https://literarydevices.net/power/">power</a> of <em>synesis</em>. This often overlooked literary device adds nuance and artistry to language, and understanding it can unlock a deeper appreciation for skillful writing.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Synesis</h1>
+<p>Have you ever encountered a <a href="https://literarydevices.net/sentence/">sentence</a> that seems to bend the rules of grammar, yet still feels… right? Perhaps a construction that appears illogical, but beautifully conveys a specific meaning? You might be witnessing the subtle <a href="https://literarydevices.net/power/">power</a> of <em>synesis</em>. This often overlooked literary device adds nuance and artistry to language, and understanding it can unlock a deeper appreciation for skillful writing.</p>
 
 <h2>What is Synesis? A Definition</h2>
 <p><strong>Synesis</strong> (pronounced SIN-eh-sis) is a <a href="figure-of-speech.html">figure of speech</a> in which a grammatically incorrect construction is used for rhetorical effect. It’s not simply a mistake; it’s a deliberate deviation from standard grammar to achieve a particular emphasis, create a specific image, or highlight a connection between ideas. Think of it as a controlled grammatical <em>error</em> used with intention. It’s about expressing a thought in a way that feels intuitively correct, even if it doesn’t follow conventional rules. It often involves a mismatch between grammatical number (singular/plural) and meaning.</p>
@@ -108,9 +105,12 @@
 
 <p>Synesis is a subtle but powerful literary device. While it’s not something you’ll use in every sentence, understanding it can deepen your appreciation for skillful writing and expand your own creative toolkit. By deliberately deviating from standard grammar, writers can create emphasis, imagery, and a unique artistic effect. It’s about making a conscious choice to prioritize meaning and artistry over strict grammatical correctness.</p>
 <p><a href="https://literarydevices.net/remember/">Remember</a>, the key to successful synesis is intentionality. When used thoughtfully, it can elevate your writing and captivate your readers. It’s not just about breaking the rules; it’s about understanding <em>why</em> and <em>how</em> to break them effectively.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="synecdoche.html">← Synecdoche</a>
+    <a class="next" href="synesthesia.html">Synesthesia →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pseudonym</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Pseudonym</h1>
-    
-	
-		    <p>Have you ever wondered why some authors do not use their real names? Or why a writer might have more than one name associated with their work? The answer often lies in the fascinating world of <strong>pseudonyms</strong>. This article will delve deep into what a pseudonym is, why authors choose to use them, and explore a wide range of examples to illustrate this common literary practice.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Pseudonym</h1>
+<p>Have you ever wondered why some authors do not use their real names? Or why a writer might have more than one name associated with their work? The answer often lies in the fascinating world of <strong>pseudonyms</strong>. This article will delve deep into what a pseudonym is, why authors choose to use them, and explore a wide range of examples to illustrate this common literary practice.</p>
 
 <h2>What is a Pseudonym? A Simple Definition</h2>
 <p>A <strong>pseudonym</strong>, also known as a pen name or alias, is a fictitious name adopted by an author. It is a name different from their legal, given name. Essentially, it is a chosen name used for publication purposes. Think of it as a stage name for writers. A pseudonym allows an author to separate their personal identity from their published work, offering a level of privacy or creating a distinct <a href="persona.html">persona</a> for different genres.</p>
@@ -96,9 +93,12 @@
 <h2>The Enduring Appeal of the Pseudonym</h2>
 
 <p>The practice of using pseudonyms continues to be popular among authors today. It offers a unique blend of privacy, creative freedom, and strategic branding. Whether it is to explore different genres, protect personal identity, or overcome historical biases, the pseudonym remains a powerful tool for writers. It is a fascinating aspect of literary history and a testament to the complex relationship between authors, their work, and their audience.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="proverb.html">← Proverb</a>
+    <a class="next" href="pun.html">Pun →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Elision</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Elision</h1>
-    
-	
-		    <p>Have you ever noticed how sometimes, when people speak or poets write, sounds seem to… disappear? Not entirely, but softened, blended, or even dropped altogether? This isn’t a mistake. It’s a literary device called <strong>elision</strong>, and it’s a powerful tool for creating <a href="rhythm.html">rhythm</a>, flow, and emphasis in language. Let’s explore what elision is, how it works, and why writers use it.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Elision</h1>
+<p>Have you ever noticed how sometimes, when people speak or poets write, sounds seem to… disappear? Not entirely, but softened, blended, or even dropped altogether? This isn’t a mistake. It’s a literary device called <strong>elision</strong>, and it’s a powerful tool for creating <a href="rhythm.html">rhythm</a>, flow, and emphasis in language. Let’s explore what elision is, how it works, and why writers use it.</p>
 
 <h2>What is Elision?</h2>
 <p>Elision is the omission of a sound or syllable when speaking—or, crucially in writing, when <em>representing</em> speech. It’s often done to maintain the flow of language, avoid awkward pronunciations, or create a specific poetic effect. Think of it as a subtle smoothing out of spoken language on the page.</p>
@@ -128,9 +125,12 @@
 <p>As a writer, elision can be a powerful tool for creating a specific effect. Use it intentionally to maintain meter, create a natural speech rhythm, or emphasize certain words.</p>
 <p>Experiment with elision in your own writing. Read your work aloud to see how it sounds, and adjust the language accordingly. By mastering this technique, you can add nuance and sophistication to your <a href="prose.html">prose</a> and poetry.</p>
 <p>Elision, while often subtle, is a testament to the fluidity and artistry of language. It’s a reminder that language is not just about what is said, but also about <em>how</em> it is said—and how it sounds.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="elegy.html">← Elegy</a>
+    <a class="next" href="ellipsis.html">Ellipsis →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

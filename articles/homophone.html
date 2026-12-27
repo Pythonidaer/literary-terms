@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Homophone</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Homophone</h1>
-    
-	
-		    <p>Words are amazing tools. They let us share thoughts, tell stories, and build worlds with language. Sometimes, though, words can be a little tricksters, sounding exactly alike but having completely different meanings and spellings. That’s where <em>homophones</em> <a href="https://literarydevices.net/come-in/">come in</a>. Understanding homophones is key to precise communication and adds a playful dimension to language exploration.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Homophone</h1>
+<p>Words are amazing tools. They let us share thoughts, tell stories, and build worlds with language. Sometimes, though, words can be a little tricksters, sounding exactly alike but having completely different meanings and spellings. That’s where <em>homophones</em> <a href="https://literarydevices.net/come-in/">come in</a>. Understanding homophones is key to precise communication and adds a playful dimension to language exploration.</p>
 
 <h2>What are Homophones? A Simple Definition</h2>
 <p>The word “homophone” comes from the Greek words “homo” meaning “same” and “phone” meaning “sound”. Therefore, a <strong>homophone</strong> is a word that shares the same pronunciation as another word but has a different meaning and usually a different spelling. It’s all about how a word <em>sounds</em>, not how it’s written or what it means.</p>
@@ -149,9 +146,12 @@
 </ul>
 <p>Recognizing and appreciating homophones can enhance your enjoyment of language and spark your creativity.</p>
 <p>Understanding homophones is a valuable skill for anyone who wants to communicate effectively. By mastering these often‑confused words, you’ll improve your writing, enhance your comprehension, and unlock a playful side of the English language. So, keep practicing, keep exploring, and keep an ear out for those tricky sound‑alikes!</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="homonyms.html">← Homonyms</a>
+    <a class="next" href="hook.html">Hook →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Monologue</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Monologue</h1>
-    
-	
-		    <p>Have you ever listened to a <a href="character.html">character</a> in a <a href="play.html">play</a> or movie really <em>think out loud</em>? That’s often a monologue! It’s a powerful tool storytellers use to reveal a character’s inner world and drive the <a href="narrative.html">narrative</a> forward. Let’s explore what a monologue is, how it works, and how to spot it in literature and performance.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Monologue</h1>
+<p>Have you ever listened to a <a href="character.html">character</a> in a <a href="play.html">play</a> or movie really <em>think out loud</em>? That’s often a monologue! It’s a powerful tool storytellers use to reveal a character’s inner world and drive the <a href="narrative.html">narrative</a> forward. Let’s explore what a monologue is, how it works, and how to spot it in literature and performance.</p>
 
 <h2>What is a Monologue?</h2>
 <p>At its simplest, a <strong>monologue</strong> is a lengthy speech delivered by a single character. But it’s more than just talking! It’s a sustained turn of speaking—but crucially, it’s often directed <em>towards</em> other characters who remain silent, or it can be a character speaking their thoughts <em>aloud</em> to the <a href="audience.html">audience</a>. The word itself comes from “mono” (meaning one) and “<a href="logos.html">logos</a>” (meaning speech).</p>
@@ -106,9 +103,12 @@
 <h2>The Power of the Single Voice</h2>
 
 <p>Monologues are a powerful literary device that can reveal character, advance plot, and explore complex themes. By understanding the different types of monologues and the techniques for writing them effectively, you can harness the <a href="https://literarydevices.net/power/">power</a> of the single voice to create compelling and unforgettable stories. They allow an audience a unique window into the interiority of a character, making them feel profoundly connected to the narrative.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="mnemonic.html">← Mnemonic</a>
+    <a class="next" href="montage.html">Montage →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Turning Point</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Turning Point</h1>
-    
-	
-		    <p>Stories aren’t just a sequence of events. They’re journeys, and every compelling journey has a moment where everything changes. That moment is often called a <strong>Turning Point</strong>. It’s a crucial element in storytelling, capable of shifting the <a href="narrative.html">narrative</a>’s direction, intensifying <a href="conflict.html">conflict</a>, and revealing <a href="character.html">character</a>.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Turning Point</h1>
+<p>Stories aren’t just a sequence of events. They’re journeys, and every compelling journey has a moment where everything changes. That moment is often called a <strong>Turning Point</strong>. It’s a crucial element in storytelling, capable of shifting the <a href="narrative.html">narrative</a>’s direction, intensifying <a href="conflict.html">conflict</a>, and revealing <a href="character.html">character</a>.</p>
 
 <h2>What is a Turning Point?</h2>
 <p>Simply put, a <strong>Turning Point</strong> is the moment in a <a href="story.html">story</a> where the <a href="protagonist.html">protagonist</a> faces a challenge or makes a decision that fundamentally alters the course of the <a href="plot.html">plot</a>. It’s the point of no return, where things can’t simply go back to how they were. It creates momentum, raising the stakes and propelling the story toward its <a href="climax.html">climax</a>.</p>
@@ -109,9 +106,12 @@
 <li><strong>Consider the Consequences</strong>: Every Turning Point should have ripple effects that shape the rest of the narrative.</li>
 </ul>
 <p>In <a href="https://literarydevices.net/conclusion/">conclusion</a>, <strong>Turning Points</strong> are the backbone of any compelling story. They drive the plot forward, reveal character, and create emotional resonance. By understanding the different types of Turning Points and how to craft them effectively, you can create stories that captivate and move your readers.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="truism.html">← Truism</a>
+    <a class="next" href="understatement.html">Understatement →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

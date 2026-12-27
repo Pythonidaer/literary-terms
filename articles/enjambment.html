@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enjambment</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Enjambment</h1>
-    
-	
-		    <p>Poetry, at its heart, is a dance between sound and sense. But poets do not just rely on <a href="rhyme.html">rhyme</a> and <a href="rhythm.html">rhythm</a> to create this dance. They also employ a fascinating technique called <strong>enjambment</strong>. Have you ever read a line of poetry and felt <em>didn’t</em> quite stop where it seemed it should? That is likely enjambment at work. Let’s explore this powerful poetic device and how it affects the reading experience.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Enjambment</h1>
+<p>Poetry, at its heart, is a dance between sound and sense. But poets do not just rely on <a href="rhyme.html">rhyme</a> and <a href="rhythm.html">rhythm</a> to create this dance. They also employ a fascinating technique called <strong>enjambment</strong>. Have you ever read a line of poetry and felt <em>didn’t</em> quite stop where it seemed it should? That is likely enjambment at work. Let’s explore this powerful poetic device and how it affects the reading experience.</p>
 
 <h2>What is Enjambment? A Definition</h2>
 <p>Enjambment, pronounced “en-JAMB-ment”, occurs when a <a href="https://literarydevices.net/phrase/">phrase</a>, <a href="https://literarydevices.net/clause/">clause</a>, or <a href="https://literarydevices.net/sentence/">sentence</a> in a <a href="poem.html">poem</a> doesn’t finish at the end of a line. Instead, it runs over, or “bleeds”, into the next line. Think of it as a continuation, a purposeful refusal to pause at the <a href="line-break.html">line break</a>. It is derived from the French word <em>enjamber</em> meaning “to step over”.</p>
@@ -128,9 +125,12 @@ hoping to escape the shadows that pursued him.
 
 <p>Once you understand enjambment, you’ll start noticing it everywhere in poetry. When you read a poem, pay attention to the line breaks. Do the lines flow smoothly into each other, or do they feel choppy and abrupt? How does enjambment affect the rhythm, pacing, and meaning of the poem? By actively looking for enjambment, you’ll gain a deeper appreciation for the artistry of poetry.</p>
 <p>Enjambment is more than just a technical device. It’s a way for poets to <a href="play.html">play</a> with language, create meaning, and engage their readers on a deeper level. So, the next time you encounter a line that seems to run on, <a href="https://literarydevices.net/remember/">remember</a> the <a href="https://literarydevices.net/power/">power</a> of enjambment!</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="end-stopped-line.html">← End-Stopped Line</a>
+    <a class="next" href="enthymeme.html">Enthymeme →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

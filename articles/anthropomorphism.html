@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anthropomorphism</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Anthropomorphism</h1>
-    
-	
-		    <p>Have you ever read a <a href="story.html">story</a> where animals talked, or objects seemed to have feelings? That’s often the work of a fascinating literary device called anthropomorphism. It’s more common than you might think, enriching stories and adding layers of meaning. Let’s explore this technique in detail!</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Anthropomorphism</h1>
+<p>Have you ever read a <a href="story.html">story</a> where animals talked, or objects seemed to have feelings? That’s often the work of a fascinating literary device called anthropomorphism. It’s more common than you might think, enriching stories and adding layers of meaning. Let’s explore this technique in detail!</p>
 
 <h2>What is Anthropomorphism?</h2>
 <p>Anthropomorphism, at its core, is the attribution of human traits, emotions, or intentions to non-human entities. These entities can be animals, objects, or even natural phenomena. The word itself comes from the Greek words <em>anthropos</em> (human) and <em>morphē</em> (form), essentially meaning ‘human form’ or ‘human shape’. It’s about giving something that isn’t human the qualities of a human.</p>
@@ -103,9 +100,12 @@
 <h2>Conclusion</h2>
 
 <p>Anthropomorphism is a versatile literary device that can add depth, meaning, and relatability to stories. From classic fables to modern novels, it continues to enrich the literary landscape. By understanding its nuances and applying it thoughtfully, writers can create memorable characters and explore complex themes in engaging and meaningful ways. So, the next time you encounter a talking animal or an object with feelings in a story, <a href="https://literarydevices.net/remember/">remember</a> the power of anthropomorphism!</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="anthology.html">← Anthology</a>
+    <a class="next" href="anti-climax.html">Anti-Climax →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

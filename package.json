@@ -5,7 +5,8 @@
   "scripts": {
     "scrape": "node scrape.js",
     "scrape:test": "LIMIT=3 node scrape.js",
-    "build": "node build-pages.js"
+    "build": "node build-pages.js",
+    "migrate-ui": "node migrate-ui.js"
   },
   "dependencies": {
     "playwright": "^1.66.1"

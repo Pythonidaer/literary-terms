@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Surrealism</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Surrealism</h1>
-    
-	
-		    <p>Have you ever dreamt something so bizarre, so illogical, yet strangely compelling? Perhaps a melting clock, a giraffe in a bathtub, or a city built of clouds? That feeling, that glimpse into the illogical and fantastical, is often the essence of Surrealism. It’s more than just <em>weirdness</em>; it’s a powerful artistic and literary movement with a rich history and a unique way of seeing the world. This exploration will unravel the core of Surrealism, its origins, techniques, and enduring legacy.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Surrealism</h1>
+<p>Have you ever dreamt something so bizarre, so illogical, yet strangely compelling? Perhaps a melting clock, a giraffe in a bathtub, or a city built of clouds? That feeling, that glimpse into the illogical and fantastical, is often the essence of Surrealism. It’s more than just <em>weirdness</em>; it’s a powerful artistic and literary movement with a rich history and a unique way of seeing the world. This exploration will unravel the core of Surrealism, its origins, techniques, and enduring legacy.</p>
 
 <h2>What is Surrealism? A Definition</h2>
 <p>At its most basic, <strong>Surrealism</strong> is a cultural movement that began in the early 1920s, and is best known for its visual artworks and writings. The term itself, coined by poet Guillaume Apollinaire, literally means ‘beyond <a href="realism.html">realism</a>’. It is an artistic philosophy that seeks to unlock the creative potential of the unconscious mind while rejecting the constraints of reason, logic, and conventional societal norms. Surrealist artists and writers aimed to create works that tap into the realm of <a href="https://literarydevices.net/dreams/">dreams</a>, fantasies, and the irrational.</p>
@@ -105,9 +102,12 @@ And whispers the name of your soul.”</p>
 <p>Surrealism’s influence extends far beyond the artistic and literary movements it spawned. Its emphasis on the unconscious, the irrational, and the <a href="https://literarydevices.net/power/">power</a> of imagination has resonated in fields such as psychology, film, fashion, and advertising.</p>
 <p>The movement’s challenge to conventional norms and its exploration of the hidden depths of human consciousness continue to inspire artists, writers, and thinkers today. Surrealism reminds us that reality is not fixed but is rather a fluid, <a href="subjective.html">subjective</a> experience shaped by our perceptions, dreams, and desires.</p>
 <p>So, the next time you encounter a bizarre image, a nonsensical <a href="https://literarydevices.net/sentence/">sentence</a>, or a dreamlike scenario, <a href="https://literarydevices.net/remember/">remember</a> the spirit of Surrealism—a celebration of the illogical, the imaginative, and the endlessly fascinating world within us.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="supporting-sentence.html">← Supporting Sentence</a>
+    <a class="next" href="suspense.html">Suspense →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

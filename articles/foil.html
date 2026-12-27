@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Foil</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Foil</h1>
-    
-	
-		    <p>Stories truly come alive when characters aren’t just individuals, but mirrors reflecting—and contrasting with—each other. This interplay, this careful <a href="character.html">character</a> construction, often relies on a powerful literary technique called a foil. Understanding foil characters can unlock deeper layers of meaning in any <a href="narrative.html">narrative</a>, helping us appreciate not only <em>who</em> the characters are, but <em>why</em> they are the way they are.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Foil</h1>
+<p>Stories truly come alive when characters aren’t just individuals, but mirrors reflecting—and contrasting with—each other. This interplay, this careful <a href="character.html">character</a> construction, often relies on a powerful literary technique called a foil. Understanding foil characters can unlock deeper layers of meaning in any <a href="narrative.html">narrative</a>, helping us appreciate not only <em>who</em> the characters are, but <em>why</em> they are the way they are.</p>
 
 <h2>What is a Foil? A Simple Definition</h2>
 <p>At its heart, a <strong>foil</strong> is a character who contrasts with another character—usually the <a href="protagonist.html">protagonist</a>—in order to highlight particular qualities of the other character. Think of it like a gemstone <a href="setting.html">setting</a>; the setting isn’t the focus, but it makes the gemstone shine brighter. The foil character doesn’t necessarily have to be <em>good</em> or <em>bad</em>; their primary purpose is to emphasize specific traits of another character through <a href="comparison.html">comparison</a> and <a href="contrast.html">contrast</a>.</p>
@@ -94,9 +91,12 @@
 </ul>
 <p>For aspiring writers, using foil characters is a powerful tool for character development and thematic resonance. By carefully crafting characters who contrast with each other, you can create a more dynamic and engaging narrative that explores complex ideas and emotions.</p>
 <p>Ultimately, the art of using foil characters lies in creating characters that are not just opposite, but <em>illuminating</em>. When done effectively, a foil character can transform a good story into a truly unforgettable one.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="flat-character.html">← Flat Character</a>
+    <a class="next" href="folklore.html">Folklore →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

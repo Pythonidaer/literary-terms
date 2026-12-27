@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hook</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Hook</h1>
-    
-	
-		    <p>Have you ever started a book and immediately <em>had</em> to keep reading? Or watched a movie where the very first scene grabbed your attention and wouldn’t let go? That’s often the <a href="https://literarydevices.net/power/">power</a> of a “hook” at work. In storytelling, a hook is a literary technique used to capture the reader’s interest from the very beginning. It’s the initial element—a <a href="https://literarydevices.net/sentence/">sentence</a>, a question, an image, an intriguing situation—that compels an <a href="audience.html">audience</a> to continue engaging with the <a href="narrative.html">narrative</a>. Let’s explore this vital element of compelling storytelling.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Hook</h1>
+<p>Have you ever started a book and immediately <em>had</em> to keep reading? Or watched a movie where the very first scene grabbed your attention and wouldn’t let go? That’s often the <a href="https://literarydevices.net/power/">power</a> of a “hook” at work. In storytelling, a hook is a literary technique used to capture the reader’s interest from the very beginning. It’s the initial element—a <a href="https://literarydevices.net/sentence/">sentence</a>, a question, an image, an intriguing situation—that compels an <a href="audience.html">audience</a> to continue engaging with the <a href="narrative.html">narrative</a>. Let’s explore this vital element of compelling storytelling.</p>
 
 <h2>What is a Hook? The Definition</h2>
 <p>Simply put, a <strong>hook</strong> is an attention grabbing opening. It’s designed to draw the reader in, making them curious about what will happen next. A strong hook doesn’t necessarily reveal the entire <a href="story.html">story</a>; rather, it presents a compelling fragment that promises a satisfying <a href="resolution.html">resolution</a>. It sets the <a href="tone.html">tone</a>, introduces a core <a href="conflict.html">conflict</a>, or establishes a sense of <a href="mystery.html">mystery</a>.</p>
@@ -105,9 +102,12 @@
 
 <p>In today’s fast paced world, readers have countless options. A strong hook is no longer a nice to have; it’s essential. It can be the difference between a reader who continues turning the pages and one who puts your story down. Invest the time and effort to craft an opening that captivates, intrigues, and compels your audience to discover what happens next.</p>
 <p>A well crafted hook isn’t just about grabbing attention; it’s about making a promise to the reader. A promise of an engaging, thought provoking, and ultimately satisfying story. When you deliver on that promise, you’ll build a loyal readership who eagerly await your next work.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="homophone.html">← Homophone</a>
+    <a class="next" href="horror.html">Horror →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

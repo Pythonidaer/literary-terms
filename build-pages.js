@@ -1,80 +1,26 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  definitionBody,
+  glossaryBody,
+  groupTerms,
+  pageShell,
+} from './page-chrome.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ARTICLES_JSON = path.join(__dirname, 'articles.json');
 const INDEX_PATH = path.join(__dirname, 'index.html');
 const ARTICLES_DIR = path.join(__dirname, 'articles');
 
-const escapeHtml = (value) =>
-  String(value)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
-
 const slugFromUrl = (url) => {
   const pathname = new URL(url).pathname.replace(/\/+$/, '');
   return pathname.split('/').filter(Boolean).at(-1);
 };
 
-const pageHtml = ({ title, body }) => `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeHtml(title)}</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
-</head>
-<body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>${escapeHtml(title)}</h1>
-    ${body}
-  </article>
-</body>
-</html>
-`;
-
 const articles = JSON.parse(await readFile(ARTICLES_JSON, 'utf8'));
 const localPages = new Map();
+const terms = [];
 
 await mkdir(ARTICLES_DIR, { recursive: true });
 
@@ -84,16 +30,24 @@ for (const item of articles) {
   const slug = slugFromUrl(item.url);
   if (!slug) continue;
 
-  localPages.set(item.url.replace(/\/+$/, '') + '/', `articles/${slug}.html`);
+  const href = `articles/${slug}.html`;
+  localPages.set(item.url.replace(/\/+$/, '') + '/', href);
+  terms.push({
+    href,
+    source: item.url,
+    title: item.article.title || slug,
+    slug,
+    html: item.article.html,
+  });
 }
 
-for (const item of articles) {
-  if (!item.ok || !item.article?.html) continue;
+terms.sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
 
-  const slug = slugFromUrl(item.url);
-  if (!slug) continue;
+const groups = groupTerms(terms);
+const availableLetters = new Set(groups.map((group) => group.letter));
 
-  let body = item.article.html.replace(/<p>\s*<\/p>/g, '');
+for (const [index, term] of terms.entries()) {
+  let body = term.html.replace(/<p>\s*<\/p>/g, '');
   body = body.replace(
     /href="(https:\/\/literarydevices\.net\/[^"]+)"/g,
     (match, href) => {
@@ -103,26 +57,34 @@ for (const item of articles) {
     }
   );
 
-  const title = item.article.title || slug;
+  const prev = terms[index - 1];
+  const next = terms[index + 1];
+
   await writeFile(
-    path.join(ARTICLES_DIR, `${slug}.html`),
-    pageHtml({ title, body })
+    path.join(ARTICLES_DIR, `${term.slug}.html`),
+    pageShell({
+      title: term.title,
+      depth: 1,
+      isDefinition: true,
+      availableLetters,
+      body: definitionBody({
+        title: term.title,
+        content: body.trim(),
+        prev: prev ? { href: path.basename(prev.href), title: prev.title } : null,
+        next: next ? { href: path.basename(next.href), title: next.title } : null,
+      }),
+    })
   );
 }
 
-const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+await writeFile(
+  INDEX_PATH,
+  pageShell({
+    title: 'Literary Terms',
+    depth: 0,
+    availableLetters,
+    body: glossaryBody(terms.length ? groups : []),
+  })
+);
 
-let indexHtml = await readFile(INDEX_PATH, 'utf8');
-for (const [remoteUrl, localHref] of localPages) {
-  const pattern = new RegExp(
-    `<a href="(?:${escapeRegExp(remoteUrl)}|${escapeRegExp(localHref)})"(?: data-source="[^"]*")?>`,
-    'g'
-  );
-  indexHtml = indexHtml.replace(
-    pattern,
-    `<a href="${localHref}" data-source="${remoteUrl}">`
-  );
-}
-await writeFile(INDEX_PATH, indexHtml);
-
-console.log(`Wrote ${localPages.size} article pages and updated index.html`);
+console.log(`Wrote ${terms.length} article pages and updated index.html`);

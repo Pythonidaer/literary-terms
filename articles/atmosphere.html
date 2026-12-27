@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Atmosphere</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Atmosphere</h1>
-    
-	
-		    <p>Have you ever walked into a room and instantly <em>felt</em> a certain way? Maybe a cozy warmth, a spooky chill, or a sense of peaceful calm? That “feeling” isn’t just about the temperature or the decorations. It’s often created by something more subtle… something writers expertly craft using a powerful literary tool called <strong>Atmosphere</strong>.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Atmosphere</h1>
+<p>Have you ever walked into a room and instantly <em>felt</em> a certain way? Maybe a cozy warmth, a spooky chill, or a sense of peaceful calm? That “feeling” isn’t just about the temperature or the decorations. It’s often created by something more subtle… something writers expertly craft using a powerful literary tool called <strong>Atmosphere</strong>.</p>
 
 <h2>What is Atmosphere in Literature?</h2>
 <p><strong>Atmosphere</strong>, in the <a href="context.html">context</a> of literature, refers to the overall feeling or <a href="mood.html">mood</a> created in a piece of writing. It’s the emotional landscape the author paints for the reader, and it’s built through descriptive language, <a href="setting.html">setting</a>, <a href="imagery.html">imagery</a>, and even the author’s choice of words. Think of it as the <a href="story.html">story</a>’s emotional weather. It’s not what happens, but how it feels to experience the story.</p>
@@ -105,9 +102,12 @@ And Immortality.”</em></p>
 <li><strong>Character Development:</strong> The atmosphere can reflect a character’s internal state or foreshadow their fate.</li>
 </ul>
 <p>In <a href="https://literarydevices.net/conclusion/">conclusion</a>, atmosphere is a powerful literary device that can transform a simple story into a truly immersive and unforgettable experience. By understanding how authors create atmosphere, readers can gain a deeper appreciation for the artistry of storytelling. And for aspiring writers, mastering the art of atmosphere is essential for crafting compelling and emotionally resonant narratives.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="asyndeton.html">← Asyndeton</a>
+    <a class="next" href="attitude.html">Attitude →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

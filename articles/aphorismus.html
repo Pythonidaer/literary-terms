@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aphorismus</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Aphorismus</h1>
-    
-	
-		    <p>Have you ever encountered a statement so profoundly concise, so brimming with wisdom, that it feels like an entire philosophy distilled into a single <a href="https://literarydevices.net/sentence/">sentence</a>? That, often, is the <a href="https://literarydevices.net/power/">power</a> of an <em>Aphorismus</em>. It’s a literary device, a rhetorical strategy, and a beautiful art form all rolled into one. Let’s explore this captivating technique and unlock its secrets.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Aphorismus</h1>
+<p>Have you ever encountered a statement so profoundly concise, so brimming with wisdom, that it feels like an entire philosophy distilled into a single <a href="https://literarydevices.net/sentence/">sentence</a>? That, often, is the <a href="https://literarydevices.net/power/">power</a> of an <em>Aphorismus</em>. It’s a literary device, a rhetorical strategy, and a beautiful art form all rolled into one. Let’s explore this captivating technique and unlock its secrets.</p>
 
 <h2>What is an Aphorismus?</h2>
 <p>An <em>Aphorismus</em>, also known as an <a href="aphorism.html">aphorism</a>, is a concise statement that contains a general truth or principle. It’s more than just a saying; it’s a carefully crafted observation about life, human nature, or the world around us. Think of it as a nugget of wisdom presented in its most potent form. Aphorisms aim for universality; they resonate because they tap into common human experiences.</p>
@@ -116,9 +113,12 @@
 <h2>The Enduring Power of Aphorismus</h2>
 
 <p>The <em>Aphorismus</em> remains a powerful literary device because it taps into our innate desire for meaning and understanding. Its concise form allows it to bypass our defenses and deliver a potent message directly to our hearts and minds. Whether found in ancient philosophy, modern literature, or everyday conversation, the aphorism continues to inspire, provoke, and illuminate the human experience. It is a testament to the enduring power of wisdom distilled into its most elegant and unforgettable form.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="aphorism.html">← Aphorism</a>
+    <a class="next" href="apologia.html">Apologia →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

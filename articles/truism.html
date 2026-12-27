@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Truism</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Truism</h1>
-    
-	
-		    <p>Have you ever heard a statement that just…felt obvious? Something so universally accepted that it barely seems worth saying? That, my friends, is often a <em>truism</em>. Let’s explore this interesting literary device and unlock its <a href="https://literarydevices.net/power/">power</a>, and its potential pitfalls!</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Truism</h1>
+<p>Have you ever heard a statement that just…felt obvious? Something so universally accepted that it barely seems worth saying? That, my friends, is often a <em>truism</em>. Let’s explore this interesting literary device and unlock its <a href="https://literarydevices.net/power/">power</a>, and its potential pitfalls!</p>
 
 <h2>What is a Truism? A Definition</h2>
 <p>A <strong>truism</strong> is a statement that is obviously true and says nothing new or interesting. It is a commonplace observation that most people already know. While not necessarily <em>false</em>, truisms lack originality and often feel cliché. They are statements of general truth that are so widely known that they offer no real insight. Think of it as stating the obvious, but in a way that can sometimes be used for rhetorical effect. Understanding <strong>what is a truism</strong> is the first step to recognizing and even <em>using</em> them intentionally.</p>
@@ -111,9 +108,12 @@ But scars remain to show the way.”</p></blockquote>
 <h2>In Conclusion</h2>
 
 <p>A <strong>truism</strong> might not be the most exciting literary device, but it’s a powerful one nonetheless. Understanding what a truism is, how it differs from other <a href="//literarydevices.net/figure-of-speech/">figures of speech</a>, and how to use it effectively can elevate your writing and communication. Don’t underestimate the impact of stating the obvious – sometimes, it’s exactly what your audience needs to hear.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="trope.html">← Trope</a>
+    <a class="next" href="turning-point.html">Turning Point →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

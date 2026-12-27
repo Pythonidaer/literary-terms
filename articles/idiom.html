@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Idiom</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Idiom</h1>
-    
-	
-		    <p>Language is a wonderfully complex thing, full of little surprises and delightful turns of <a href="https://literarydevices.net/phrase/">phrase</a>. Have you ever stopped to think about how often we <em>don’t</em> mean exactly what we say? That’s where idioms <a href="https://literarydevices.net/come-in/">come in</a>. They’re those expressions where the meaning isn’t obvious from the individual words. They add color, personality, and a touch of playful <a href="ambiguity.html">ambiguity</a> to our communication. Understanding idioms isn’t just about expanding your vocabulary, it’s about unlocking a deeper understanding of how language works and how people truly communicate.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Idiom</h1>
+<p>Language is a wonderfully complex thing, full of little surprises and delightful turns of <a href="https://literarydevices.net/phrase/">phrase</a>. Have you ever stopped to think about how often we <em>don’t</em> mean exactly what we say? That’s where idioms <a href="https://literarydevices.net/come-in/">come in</a>. They’re those expressions where the meaning isn’t obvious from the individual words. They add color, personality, and a touch of playful <a href="ambiguity.html">ambiguity</a> to our communication. Understanding idioms isn’t just about expanding your vocabulary, it’s about unlocking a deeper understanding of how language works and how people truly communicate.</p>
 
 <h2>What is an Idiom?</h2>
 <p>An <strong>idiom</strong> is a phrase or expression whose meaning cannot be understood from the literal meaning of its individual words. It’s a <a href="figure-of-speech.html">figure of speech</a> where the collective meaning is different from the sum of its parts. Think of it as a secret code within a language – everyone understands it, but a newcomer might be puzzled. It’s important to recognize that idioms are culture specific. What makes sense in one language or culture may not translate directly to another.</p>
@@ -95,9 +92,12 @@
 
 <p>The best way to learn idioms is through exposure. Read widely, listen to native speakers, and pay attention to how people use language in everyday conversations. Don’t be afraid to <a href="https://literarydevices.net/community/ask/">ask</a> for clarification if you encounter an idiom you don’t understand. There are also many resources available online and in libraries that can help you expand your idiomatic vocabulary.</p>
 <p><a href="https://literarydevices.net/remember/">Remember</a>, idioms are a vibrant and essential part of any language. They add richness, nuance, and personality to our communication. By understanding and appreciating idioms, we can unlock a deeper understanding of language and culture, and communicate more effectively with others. Embracing these <a href="//literarydevices.net/figure-of-speech/">figures of speech</a> doesn’t just broaden your vocabulary, it enhances your ability to think creatively and express yourself with greater precision and flair.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="iambic-pentameter.html">← Iambic Pentameter</a>
+    <a class="next" href="illusion.html">Illusion →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

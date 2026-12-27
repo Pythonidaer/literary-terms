@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comedy</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Comedy</h1>
-    
-	
-		    <p>Laughter is a universal language, and at the heart of that language lies comedy. But comedy isn’t <em>just</em> about being funny. It’s a sophisticated art form with a rich history and a surprising number of techniques. This guide will explore the world of comedy, from its simplest definitions to its most complex applications, equipping you with a deeper understanding of this delightful literary and artistic device.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Comedy</h1>
+<p>Laughter is a universal language, and at the heart of that language lies comedy. But comedy isn’t <em>just</em> about being funny. It’s a sophisticated art form with a rich history and a surprising number of techniques. This guide will explore the world of comedy, from its simplest definitions to its most complex applications, equipping you with a deeper understanding of this delightful literary and artistic device.</p>
 
 <h2>What is Comedy? A Basic Definition</h2>
 <p>At its most basic, <strong>comedy</strong> is a <a href="genre.html">genre</a> of creative work, literature, film, and theatre, intended to amuse. It aims to make an <a href="audience.html">audience</a> laugh, and often does so by highlighting the absurdities of human life. However, it’s more than just jokes. Comedy often involves a happy ending, or at least a <a href="resolution.html">resolution</a> that isn’t tragic. It frequently contrasts with <a href="tragedy.html">tragedy</a>, which explores darker, more serious themes.</p>
@@ -95,9 +92,12 @@
 <p>Comedy isn’t limited to stand-up routines or sitcoms. It’s a powerful force in literature, film, theatre, and other art forms. Shakespeare is renowned for his comedies, like <em>“A Midsummer <a href="https://literarydevices.net/night/">Night</a>’s Dream”</em> and <em>“<a href="https://literarydevices.net/twelfth-night/">Twelfth Night</a>,”</em> which blend witty <a href="dialogue.html">dialogue</a>, mistaken identities, and romantic entanglements. Modern novels also often incorporate comedic elements, even in works that are primarily serious.</p>
 <p>Ultimately, comedy is a reflection of our shared humanity. It allows us to laugh at ourselves, to <a href="critique.html">critique</a> society, and to find joy in the absurdities of life. By understanding the techniques and nuances of comedy, we can appreciate its power and its enduring appeal.</p>
 <p>Whether it’s a simple joke or a complex satire, comedy offers a unique and valuable <a href="perspective.html">perspective</a> on the world. It challenges us to think critically, to question assumptions, and to find humor in even the darkest of times.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="colloquialism.html">← Colloquialism</a>
+    <a class="next" href="comic-relief.html">Comic Relief →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

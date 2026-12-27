@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Flat Character</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Flat Character</h1>
-    
-	
-		    <p>Stories come alive through the characters within them. While some characters undergo significant transformations, others remain remarkably consistent. This consistency defines a crucial literary device known as the flat <a href="character.html">character</a>. Understanding flat characters is key to appreciating how authors construct narratives and how we, as readers, engage with those stories.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Flat Character</h1>
+<p>Stories come alive through the characters within them. While some characters undergo significant transformations, others remain remarkably consistent. This consistency defines a crucial literary device known as the flat <a href="character.html">character</a>. Understanding flat characters is key to appreciating how authors construct narratives and how we, as readers, engage with those stories.</p>
 
 <h2>What is a Flat Character?</h2>
 <p>A <strong>flat character</strong>, also known as a stock character or a two-dimensional character, is a character who embodies a single trait or characteristic. Unlike round characters who are complex and multifaceted, flat characters remain largely the same throughout the <a href="story.html">story</a>. They serve a specific purpose in the <a href="narrative.html">narrative</a>, often to provide <a href="comic-relief.html">comic relief</a>, represent an idea, or highlight the qualities of another character, but they don’t experience substantial inner change or growth.</p>
@@ -115,9 +112,12 @@
 <h2>Conclusion</h2>
 
 <p>Flat characters, by definition, lack complexity, but this absence can be a powerful tool in storytelling. Their consistency provides a clear counterpoint to the development of round characters, helps maintain narrative flow, and can reinforce thematic elements. By understanding how and when to deploy flat characters, writers can strengthen both character dynamics and plot structure. Ultimately, while round characters may offer intricate personal journeys, flat characters supply the essential backdrop that allows those journeys to unfold.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="flashback.html">← Flashback</a>
+    <a class="next" href="foil.html">Foil →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

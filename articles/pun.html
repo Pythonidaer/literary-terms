@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pun</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Pun</h1>
-    
-	
-		    <p>Have you ever heard a joke that made you groan <em>and</em> laugh at the same time? Chances are, that joke relied on a <strong>pun</strong>! Puns are a playful and clever literary device, adding <a href="humor.html">humor</a> and depth to language. Let’s explore this fascinating technique, from its simplest form to its more sophisticated uses.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Pun</h1>
+<p>Have you ever heard a joke that made you groan <em>and</em> laugh at the same time? Chances are, that joke relied on a <strong>pun</strong>! Puns are a playful and clever literary device, adding <a href="humor.html">humor</a> and depth to language. Let’s explore this fascinating technique, from its simplest form to its more sophisticated uses.</p>
 
 <h2>What is a Pun?</h2>
 <p>A <strong>pun</strong>, also known as <a href="paronomasia.html">paronomasia</a>, is a joke exploiting the different possible meanings of a word, or the fact that there are words that sound alike but have different meanings. It’s a form of wordplay that relies on <a href="ambiguity.html">ambiguity</a>. At its core, a pun creates a humorous effect by presenting two interpretations of a single word or <a href="https://literarydevices.net/phrase/">phrase</a>. It’s often considered the lowest form of humor, but when executed well, it can be surprisingly effective and memorable.</p>
@@ -107,9 +104,12 @@
 <li><strong>Thematic Resonance:</strong> Puns can subtly reinforce a <a href="theme.html">theme</a> or message within a work.</li>
 </ul>
 <p>In <a href="https://literarydevices.net/conclusion/">conclusion</a>, the pun is a versatile and engaging literary device. From simple jokes to sophisticated literary techniques, puns add layers of meaning and delight to language. So, go ahead, embrace the playfulness of words, and don’t be afraid to pun! It’s a delightful way to exercise your wit and creativity.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="pseudonym.html">← Pseudonym</a>
+    <a class="next" href="quatrain.html">Quatrain →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

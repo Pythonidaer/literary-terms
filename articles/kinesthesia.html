@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kinesthesia</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Kinesthesia</h1>
-    
-	
-		    <p>Have you ever <em>felt</em> a <a href="poem.html">poem</a>, not just read it? Or perhaps a <em><a href="story.html">story</a></em> made your muscles tense, or your skin prickle? That’s often the magic of kinesthesia at work. It’s a powerful literary device that brings writing to life, making it more than just words on a page. Let’s explore this fascinating concept!</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Kinesthesia</h1>
+<p>Have you ever <em>felt</em> a <a href="poem.html">poem</a>, not just read it? Or perhaps a <em><a href="story.html">story</a></em> made your muscles tense, or your skin prickle? That’s often the magic of kinesthesia at work. It’s a powerful literary device that brings writing to life, making it more than just words on a page. Let’s explore this fascinating concept!</p>
 
 <h2>What is Kinesthesia?</h2>
 <p><strong>Kinesthesia</strong>, in literature, refers to the use of language to convey a sense of movement or sensation. It’s about describing actions and feelings in a way that allows the reader to almost physically <em>experience</em> them. It appeals to the reader’s sense of bodily motion and feeling, creating a more immersive and visceral experience. Think of it as writing that makes you <em>feel</em> something in your body as you read.</p>
@@ -107,9 +104,12 @@
 
 <p>Kinesthesia is more than just a literary device; it’s a way to connect with readers on a deeper level. By engaging their physical awareness, you can create a more immersive, memorable, and emotionally resonant experience. When used effectively, kinesthesia can bring your writing to life, making it truly unforgettable.</p>
 <p>By mastering the art of kinesthesia, you can elevate your writing and transport your readers into the heart of the story. It’s a powerful tool for creating vivid imagery, conveying emotion, and making your writing truly unforgettable.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="kenning.html">← Kenning</a>
+    <a class="next" href="kinesthetic-imagery.html">Kinesthetic Imagery →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

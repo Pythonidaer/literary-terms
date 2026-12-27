@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hero</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Hero</h1>
-    
-	
-		    <p>Stories have always captivated us, and at the heart of many great tales lies a compelling figure—the hero. But what <em>exactly</em> makes a <a href="character.html">character</a> a hero? It’s more than just bravery or strength. Let’s explore this crucial literary device and understand how heroes shape narratives.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Hero</h1>
+<p>Stories have always captivated us, and at the heart of many great tales lies a compelling figure—the hero. But what <em>exactly</em> makes a <a href="character.html">character</a> a hero? It’s more than just bravery or strength. Let’s explore this crucial literary device and understand how heroes shape narratives.</p>
 
 <h2>What is a Hero in Literature?</h2>
 <p>In its simplest form, a <strong>hero</strong> is the main character in a <a href="story.html">story</a>, often admired for <a href="https://literarydevices.net/courage/">courage</a>, noble qualities, and significant achievements. They aren’t necessarily perfect, but they typically strive for something greater than themselves. The hero’s journey often involves overcoming obstacles and facing challenges that test their character.</p>
@@ -113,9 +110,12 @@
 <p>The definition of a “hero” is not static. Modern literature often challenges traditional notions of heroism, presenting characters who are flawed, morally ambiguous, or even anti‑heroes. This reflects a growing recognition that heroism can take many forms and that even ordinary people can be capable of extraordinary acts.</p>
 <p>Ultimately, the hero is a powerful literary device that allows writers to explore complex themes, examine human nature, and inspire audiences. By understanding the different types of heroes and the <a href="https://literarydevices.net/patterns/">patterns</a> of the heroic journey, you can unlock a deeper appreciation for the art of storytelling and the enduring <a href="https://literarydevices.net/power/">power</a> of the human spirit.</p>
 <p>Whether grand or subtle, the presence of a hero (or the <em>absence</em> of one) shapes narratives and leaves a lasting impression on readers and viewers alike.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="harangue.html">← Harangue</a>
+    <a class="next" href="homage.html">Homage →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>

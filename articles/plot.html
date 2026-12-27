@@ -4,51 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Plot</title>
-  <style>
-    body {
-      font-family: Georgia, serif;
-      margin: 2rem auto;
-      max-width: 40rem;
-      padding: 0 1rem;
-      color: #222;
-      background: #fff;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3 {
-      font-weight: normal;
-      color: #222;
-    }
-
-    a {
-      color: #2b6cb0;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-    }
-
-    td {
-      border: 1px solid #ddd;
-      padding: 0.4rem 0.6rem;
-      vertical-align: top;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 1.25rem;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <a class="back" href="../index.html">Literary Terms</a>
-  <article>
-    <h1>Plot</h1>
-    
-	
-		    <p>Stories captivate us, don’t they? But what <em>makes</em> a <a href="story.html">story</a> truly compelling? Often, it’s not just <em>what</em> happens, but <em>how</em> it happens—the sequence of events that unfolds. That sequence, carefully crafted and intentionally arranged, is what we call the <strong>Plot</strong>. Understanding plot is fundamental to appreciating any <a href="narrative.html">narrative</a>, from the simplest <a href="fairy-tale.html">fairy tale</a> to the most complex <a href="novel.html">novel</a>. Let us explore this crucial element of storytelling.</p>
+  <header class="topbar">
+    <a class="brand brand-back" href="../index.html"><em>← Literary Terms</em></a>
+    <button class="menu-toggle" id="toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Show A to Z">
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  <nav id="rail" aria-label="Jump to letter">
+    <button type="button" data-letter="A">A</button>
+    <button type="button" data-letter="B">B</button>
+    <button type="button" data-letter="C">C</button>
+    <button type="button" data-letter="D">D</button>
+    <button type="button" data-letter="E">E</button>
+    <button type="button" data-letter="F">F</button>
+    <button type="button" data-letter="G">G</button>
+    <button type="button" data-letter="H">H</button>
+    <button type="button" data-letter="I">I</button>
+    <button type="button" data-letter="J">J</button>
+    <button type="button" data-letter="K">K</button>
+    <button type="button" data-letter="L">L</button>
+    <button type="button" data-letter="M">M</button>
+    <button type="button" data-letter="N">N</button>
+    <button type="button" data-letter="O">O</button>
+    <button type="button" data-letter="P">P</button>
+    <button type="button" data-letter="Q">Q</button>
+    <button type="button" data-letter="R">R</button>
+    <button type="button" data-letter="S">S</button>
+    <button type="button" data-letter="T">T</button>
+    <button type="button" data-letter="U">U</button>
+    <button type="button" data-letter="V">V</button>
+    <button type="button" data-letter="W">W</button>
+    <button type="button" data-letter="Z">Z</button>
+  </nav>
+  <main class="definition">
+    <article>
+      <h1>Plot</h1>
+<p>Stories captivate us, don’t they? But what <em>makes</em> a <a href="story.html">story</a> truly compelling? Often, it’s not just <em>what</em> happens, but <em>how</em> it happens—the sequence of events that unfolds. That sequence, carefully crafted and intentionally arranged, is what we call the <strong>Plot</strong>. Understanding plot is fundamental to appreciating any <a href="narrative.html">narrative</a>, from the simplest <a href="fairy-tale.html">fairy tale</a> to the most complex <a href="novel.html">novel</a>. Let us explore this crucial element of storytelling.</p>
 
 <h2>What is Plot? A Simple Definition</h2>
 <p>At its core, <strong>plot</strong> is the series of events that make up a story. It is not merely <em>what</em> happens, but the <em>cause and effect</em> relationship between those events. Think of it as the blueprint of a story, guiding the reader through the narrative. It’s the question of “what happens next?” that keeps us turning the pages.</p>
@@ -108,9 +105,12 @@
 
 <p>Understanding plot isn’t just for readers. It is essential for anyone interested in storytelling. As a reader, it deepens your appreciation for the craft. As a writer, it provides the tools to create compelling and engaging narratives. By mastering the elements of plot, you can craft stories that captivate, move, and resonate with your <a href="audience.html">audience</a>.</p>
 <p>Ultimately, plot is the engine that drives a story forward. It is the carefully constructed sequence of events that keeps us turning the pages, eager to discover what happens next. By understanding how plot works, you unlock a deeper appreciation for the art of storytelling.</p>
-
-
-	    
-  </article>
+    </article>
+    <nav class="term-nav" aria-label="Adjacent terms">
+    <a class="prev" href="pleonasm.html">← Pleonasm</a>
+    <a class="next" href="plot-twist.html">Plot Twist →</a>
+    </nav>
+  </main>
+  <script src="../app.js"></script>
 </body>
 </html>
