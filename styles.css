@@ -18,6 +18,7 @@
 html {
   scroll-padding-top: var(--bar-height);
   background: var(--bg);
+  overflow-x: hidden;
 }
 
 body {
@@ -28,6 +29,7 @@ body {
   line-height: 1.6;
   color: var(--text);
   background: var(--bg);
+  overflow-x: hidden;
 }
 
 a {
@@ -115,23 +117,26 @@ a {
 
 #rail {
   position: fixed;
-  top: var(--bar-height);
-  right: 0;
-  bottom: 0;
+  top: 64px;
+  right: 24px;
+  bottom: 8px;
   z-index: 35;
   display: flex;
   flex-direction: column;
   width: var(--rail-width);
+  overflow: visible;
   touch-action: none;
   user-select: none;
-  transform: translateX(100%);
-  visibility: hidden;
-  transition: transform 0.3s, visibility 0.3s;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(calc(100% + 24px));
+  transition: transform 0.3s, opacity 0.3s;
 }
 
 #rail.open {
+  opacity: 1;
+  pointer-events: auto;
   transform: none;
-  visibility: visible;
 }
 
 #rail button {
@@ -143,17 +148,27 @@ a {
   color: var(--muted);
   font: 12px/1 var(--font);
   cursor: pointer;
-  transition: transform 0.12s, color 0.12s;
+  transform-origin: right center;
+  transition: transform 0.12s, color 0.12s, opacity 0.12s;
 }
 
 #rail button:focus-visible {
   outline-offset: 0;
 }
 
+main {
+  transform-origin: 0 0;
+  transition: transform 0.3s;
+}
+
+body.aside main {
+  transform: scale(0.82);
+}
+
 .glossary {
   max-width: 1040px;
   margin: 0 auto;
-  padding: calc(var(--bar-height) + 36px) var(--side) 72px;
+  padding: calc(var(--bar-height) + 36px) 44px 72px var(--side);
 }
 
 .glossary-columns {
@@ -163,12 +178,12 @@ a {
 
 .letter-heading {
   column-span: all;
-  margin: 40px 0 12px;
-  padding: 0 0 8px;
+  margin: 24px 0 4px;
+  padding: 0 0 1px;
   border-bottom: 1px solid var(--text);
   font-size: 40px;
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .letter-heading::after {
@@ -199,7 +214,7 @@ a {
 .definition {
   max-width: 640px;
   margin: 0 auto;
-  padding: calc(var(--bar-height) + 36px) var(--side) 72px;
+  padding: calc(var(--bar-height) + 36px) 44px 72px var(--side);
 }
 
 .definition h1 {
@@ -312,7 +327,8 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .topbar,
   #rail,
-  #rail button {
+  #rail button,
+  main {
     transition: none;
   }
 }
