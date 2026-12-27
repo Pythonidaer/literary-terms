@@ -6,6 +6,7 @@
   --bar-height: 56px;
   --rail-width: 44px;
   --side: 24px;
+  --safe-top: env(safe-area-inset-top, 0px);
   --font: "Literata", Georgia, serif;
 }
 
@@ -16,7 +17,7 @@
 }
 
 html {
-  scroll-padding-top: var(--bar-height);
+  scroll-padding-top: calc(var(--bar-height) + var(--safe-top));
   background: var(--bg);
   overflow-x: hidden;
 }
@@ -50,8 +51,8 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: var(--bar-height);
-  padding: 0 var(--side);
+  height: calc(var(--bar-height) + var(--safe-top));
+  padding: var(--safe-top) var(--side) 0;
   background: var(--bg);
   border-bottom: 1px solid var(--border);
   transform: translateY(0);
@@ -117,7 +118,7 @@ a {
 
 #rail {
   position: fixed;
-  top: 64px;
+  top: calc(64px + var(--safe-top));
   right: 24px;
   bottom: 8px;
   z-index: 35;
@@ -168,7 +169,7 @@ body.aside main {
 .glossary {
   max-width: 1040px;
   margin: 0 auto;
-  padding: calc(var(--bar-height) + 36px) 44px 72px var(--side);
+  padding: calc(var(--bar-height) + var(--safe-top) + 36px) 44px 72px var(--side);
 }
 
 .glossary-columns {
@@ -214,7 +215,7 @@ body.aside main {
 .definition {
   max-width: 640px;
   margin: 0 auto;
-  padding: calc(var(--bar-height) + 36px) 44px 72px var(--side);
+  padding: calc(var(--bar-height) + var(--safe-top) + 36px) 44px 72px var(--side);
 }
 
 .definition h1 {

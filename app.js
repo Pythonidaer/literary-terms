@@ -1,3 +1,15 @@
+if ("serviceWorker" in navigator) {
+  const appScript = document.querySelector('script[src$="app.js"]');
+  const root = appScript
+    ? new URL(".", appScript.src)
+    : new URL(".", window.location.href);
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register(new URL("sw.js", root), { scope: root.pathname })
+      .catch(() => {});
+  });
+}
+
 (() => {
   const bar = document.querySelector(".topbar");
   const toggle = document.querySelector("#toggle");

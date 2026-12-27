@@ -12,6 +12,18 @@ export const letterForTerm = (title) => {
 
 const assetPrefix = (depth) => (depth === 0 ? "" : "../");
 
+const pwaHead = (prefix) => `  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="A glossary of literary terms and devices, available offline.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Literary Terms">
+  <link rel="manifest" href="${prefix}manifest.webmanifest">
+  <link rel="icon" href="${prefix}icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="${prefix}icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="${prefix}icons/apple-touch-icon.png">`;
+
 const railHtml = ({ availableLetters }) => {
   const letters = [...availableLetters].sort();
   const buttons = letters
@@ -52,7 +64,7 @@ export const pageShell = ({
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+${pwaHead(prefix)}
   <title>${escapeHtml(title)}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
